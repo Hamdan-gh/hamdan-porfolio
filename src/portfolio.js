@@ -179,35 +179,23 @@ const workExperiences = {
       ]
     },
     {
-      role: "Founder & CEO",
-      company: "HIGAN TECHNOLOGIES",
-      companylogo: require("./assets/images/higan_logo.png"),
-      date: "2023 - Present",
-      desc: "Building innovative tech solutions for African markets",
+      role: "Entrepreneurship with Tech Internship",
+      company: "DeeTek",
+      companylogo: require("./assets/images/Deetek.jpg"),
+      date: "2024",
+      desc: "Technology Entrepreneurship & Innovation",
       descBullets: [
-        "Leading development of multiple products including payment systems and delivery platforms",
-        "Managing cross-functional teams and product development lifecycle",
-        "Implementing scalable architectures and best practices",
-        "Partnering with businesses for custom software solutions"
-      ]
-    },
-    {
-      role: "National Service Personnel",
-      company: "Open Heaven School",
-      companylogo: require("./assets/images/school_logo.png"),
-      date: "2026 - 2027",
-      desc: "Educational Content Development",
-      descBullets: [
-        "Preparing JHS Basic 7 Career Technology examination papers",
-        "Creating comprehensive marking guides for 2026/2027 academic year",
-        "Ensuring alignment with Ghana Education Service curriculum standards",
-        "Mentoring students in ICT and technology subjects"
+        "Learned entrepreneurial skills in technology sector",
+        "Developed business strategies for tech startups",
+        "Worked on innovative technology solutions and product development",
+        "Gained experience in project management and team collaboration",
+        "Applied software engineering principles to business challenges"
       ]
     },
     {
       role: "Internship - Customer Care & IT Support",
       company: "Stanbic Bank (via AgroLink Partnership)",
-      companylogo: require("./assets/images/Deetek.jpg"),
+      companylogo: require("./assets/images/agrolink_logo.png"),
       date: "2024",
       desc: "Banking Technology & Customer Service",
       descBullets: [
