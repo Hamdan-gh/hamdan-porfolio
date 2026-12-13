@@ -8,7 +8,7 @@ const Profile = () => {
       <div className="profile-card">
         <div className="profile-image">
           <img
-            src={require("../../assets/images/profile.png")}
+            src={require("../../assets/images/hamdan_profile.jpg")}
             alt={greeting.username}
             onError={(e) => {
               e.target.src = `https://ui-avatars.com/api/?name=${encodeURIComponent(

@@ -17,9 +17,9 @@ const greeting = {
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/yourusername",
+  github: "https://github.com/Hamdan-gh",
   linkedin: "https://www.linkedin.com/in/hamdan-hamidu",
-  gmail: "hamdanhamidu@gmail.com",
+  gmail: "hamdan.hamidu@higantech.com",
   twitter: "https://twitter.com/yourhandle",
   facebook: "https://www.facebook.com/yourprofile",
   instagram: "https://www.instagram.com/yourhandle",
@@ -259,7 +259,7 @@ const bigProjects = {
   subtitle: "INNOVATIVE SOLUTIONS SOLVING REAL-WORLD PROBLEMS",
   projects: [
     {
-      image: require("./assets/images/agrolink_banner.png"),
+      image: require("./assets/images/agrolink_banner.jpg"),
       projectName: "AgroLink",
       projectDesc: "AgriTech platform connecting smallholder farmers in Northern Ghana with buyers and logistics drivers. Features marketplace, real-time tracking, Paystack payments, and SMS notifications.",
       footerLink: [
@@ -281,7 +281,7 @@ const bigProjects = {
       ]
     },
     {
-      image: require("./assets/images/exsie_banner.png"),
+      image: require("./assets/images/exsie_banner.jpg"),
       projectName: "EXSIE Delivery",
       projectDesc: "On-demand delivery platform streamlining logistics and package delivery services with real-time tracking and efficient route optimization.",
       footerLink: [
@@ -469,7 +469,7 @@ const contactInfo = {
   title: "Contact Me",
   subtitle: "LET'S BUILD SOMETHING AMAZING TOGETHER",
   number: "+233-XX-XXX-XXXX",
-  email_address: "hamdanhamidu@gmail.com"
+  email_address: "hamdan.hamidu@higantech.com"
 };
 
 // Twitter Section

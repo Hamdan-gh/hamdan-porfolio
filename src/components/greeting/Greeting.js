@@ -47,8 +47,8 @@ const Greeting = () => {
           <Fade right duration={1000} distance="40px">
             <div className="greeting-image">
               <img
-                src={require("../../assets/images/developer.svg")}
-                alt="Developer illustration"
+                src={require("../../assets/images/hamdan_profile.jpg")}
+                alt="Hamdan - Software Developer"
               />
             </div>
           </Fade>
