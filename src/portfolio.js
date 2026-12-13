@@ -247,7 +247,7 @@ const workExperiences = {
     {
       role: "Cardano Ghana Ambassador",
       company: "Cardano Blockchain",
-      companylogo: require("./assets/images/cardano_logo.png"),
+      companylogo: require("./assets/images/cardano.jpg"),
       date: "2023 - 2024",
       desc: "Blockchain Advocacy & Community Building",
       descBullets: [
