@@ -290,7 +290,7 @@ const bigProjects = {
       projectDesc: "Technology company building innovative software solutions including payment systems, delivery platforms, and custom business applications for African markets.",
       footerLink: [
         {
-          name: "Learn More",
+          name: "Visit Website",
           url: "#"
         }
       ]
@@ -301,7 +301,7 @@ const bigProjects = {
       projectDesc: "On-demand delivery platform streamlining logistics and package delivery services with real-time tracking and efficient route optimization.",
       footerLink: [
         {
-          name: "View Project",
+          name: "Visit Website",
           url: "#"
         }
       ]
@@ -312,18 +312,18 @@ const bigProjects = {
       projectDesc: "IoT-based sanitation monitoring system for public facilities, tracking cleanliness metrics and maintenance schedules with real-time alerts.",
       footerLink: [
         {
-          name: "GitHub Repository",
-          url: "https://github.com/yourusername/sanisentinel"
+          name: "Visit Website",
+          url: "#"
         }
       ]
     },
     {
-      image: require("./assets/images/sanitracker_banner.png"),
-      projectName: "SaniTrack - IoT Flood Monitor",
-      projectDesc: "ESP32-based flood monitoring system with ultrasonic sensors, real-time web dashboard, and SMS alerts for disaster prevention in Northern Ghana.",
+      image: require("./assets/images/rubyfaith page.png"),
+      projectName: "RubyFaith",
+      projectDesc: "Modern e-commerce platform for women's fashion and clothing. Features secure online shopping, product catalogs, shopping cart, payment integration, and seamless checkout experience for ladies' wear.",
       footerLink: [
         {
-          name: "View Demo",
+          name: "Visit Website",
           url: "#"
         }
       ]
@@ -334,7 +334,7 @@ const bigProjects = {
       projectDesc: "Blockchain-powered tree planting platform with QR code verification, smart contracts for carbon credits, and transparent environmental impact tracking.",
       footerLink: [
         {
-          name: "Explore Project",
+          name: "Visit Website",
           url: "#"
         }
       ]
@@ -345,7 +345,7 @@ const bigProjects = {
       projectDesc: "Final Year Project: AI-powered educational assessment platform with automated grading, analytics dashboard, and student performance insights.",
       footerLink: [
         {
-          name: "View Documentation",
+          name: "Visit Website",
           url: "#"
         }
       ]
