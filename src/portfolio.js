@@ -104,7 +104,7 @@ const educationInfo = {
   schools: [
     {
       schoolName: "University for Development Studies",
-      logo: require("./assets/images/uds_logo.png"),
+      logo: require("./assets/images/uds.jpg"),
       subHeader: "Bachelor of Science in Computer Science",
       duration: "September 2022 - November 2026",
       desc: "Graduated with Honours",
@@ -205,9 +205,36 @@ const workExperiences = {
       ]
     },
     {
+      role: "Internship - Customer Care & IT Support",
+      company: "Stanbic Bank (via AgroLink Partnership)",
+      companylogo: require("./assets/images/Deetek.jpg"),
+      date: "2024",
+      desc: "Banking Technology & Customer Service",
+      descBullets: [
+        "Provided customer care services for banking clients",
+        "Resolved IT-related issues and technical support requests",
+        "Assisted with AgroLink-Stanbic collaboration initiatives",
+        "Gained insights into financial technology and banking operations"
+      ]
+    },
+    {
+      role: "Software Engineering Intern",
+      company: "HackerBoost",
+      companylogo: require("./assets/images/Hackerboost.jpg"),
+      date: "2023 - 2024",
+      desc: "Software Development & Database Management",
+      descBullets: [
+        "Learned advanced software engineering principles and best practices",
+        "Worked on banking software solutions and financial applications",
+        "Gained expertise in database management and optimization",
+        "Collaborated on real-world projects with experienced developers",
+        "Enhanced skills in full-stack development and system architecture"
+      ]
+    },
+    {
       role: "Publicity Secretary",
       company: "Better Dream Foundation Ghana",
-      companylogo: require("./assets/images/bdf_logo.png"),
+      companylogo: require("./assets/images/better dream foundation.jpg"),
       date: "2024 - Present",
       desc: "Driving youth empowerment and IT initiatives",
       descBullets: [
@@ -220,7 +247,7 @@ const workExperiences = {
     {
       role: "Deputy Clerk, Majority Caucus",
       company: "UDS Student Parliament",
-      companylogo: require("./assets/images/parliament_logo.png"),
+      companylogo: require("./assets/images/student parliament.jpg"),
       date: "2024 - 2025",
       desc: "Student Leadership & Governance",
       descBullets: [
