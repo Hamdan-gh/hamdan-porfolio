@@ -18,10 +18,10 @@ const greeting = {
 
 const socialMediaLinks = {
   github: "https://github.com/Hamdan-gh",
-  linkedin: "https://www.linkedin.com/in/hamdan-hamidu",
-  gmail: "hamdan.hamidu@higantech.com",
-  twitter: "https://twitter.com/yourhandle",
-  facebook: "https://www.facebook.com/yourprofile",
+  linkedin: "https://www.linkedin.com/in/hamid-hamdan-49a738274",
+  gmail: "saeedhamdan360x@gmail.com",
+  twitter: "https://x.com/IPhone_13h",
+  facebook: "https://www.facebook.com/profile.php?id=100087709793448",
   instagram: "https://www.instagram.com/yourhandle",
   display: true // Set true to display this section, defaults to false
 };
@@ -483,8 +483,8 @@ const podcastSection = {
 const contactInfo = {
   title: "Contact Me",
   subtitle: "LET'S BUILD SOMETHING AMAZING TOGETHER",
-  number: "+233-XX-XXX-XXXX",
-  email_address: "hamdan.hamidu@higantech.com"
+  number: "+233-20-130-7799",
+  email_address: "saeedhamdan360x@gmail.com"
 };
 
 // Twitter Section
