@@ -274,7 +274,7 @@ const bigProjects = {
   subtitle: "INNOVATIVE SOLUTIONS SOLVING REAL-WORLD PROBLEMS",
   projects: [
     {
-      image: require("./assets/images/agrolink_banner.jpg"),
+      image: require("./assets/images/agrolink page.png"),
       projectName: "AgroLink",
       projectDesc: "AgriTech platform connecting smallholder farmers in Northern Ghana with buyers and logistics drivers. Features marketplace, real-time tracking, Paystack payments, and SMS notifications.",
       footerLink: [
@@ -296,7 +296,7 @@ const bigProjects = {
       ]
     },
     {
-      image: require("./assets/images/exsie_banner.jpg"),
+      image: require("./assets/images/Exsie page.png"),
       projectName: "EXSIE Delivery",
       projectDesc: "On-demand delivery platform streamlining logistics and package delivery services with real-time tracking and efficient route optimization.",
       footerLink: [
@@ -307,7 +307,7 @@ const bigProjects = {
       ]
     },
     {
-      image: require("./assets/images/sanisentinel_banner.png"),
+      image: require("./assets/images/sanisentinel page.png"),
       projectName: "SaniSentinel",
       projectDesc: "IoT-based sanitation monitoring system for public facilities, tracking cleanliness metrics and maintenance schedules with real-time alerts.",
       footerLink: [
@@ -329,7 +329,7 @@ const bigProjects = {
       ]
     },
     {
-      image: require("./assets/images/ecogrow_banner.png"),
+      image: require("./assets/images/ecogrow page.png"),
       projectName: "EcoGrow",
       projectDesc: "Blockchain-powered tree planting platform with QR code verification, smart contracts for carbon credits, and transparent environmental impact tracking.",
       footerLink: [
@@ -340,7 +340,7 @@ const bigProjects = {
       ]
     },
     {
-      image: require("./assets/images/assessment_banner.png"),
+      image: require("./assets/images/smart assesment page.png"),
       projectName: "Smart Assessment System",
       projectDesc: "Final Year Project: AI-powered educational assessment platform with automated grading, analytics dashboard, and student performance insights.",
       footerLink: [
