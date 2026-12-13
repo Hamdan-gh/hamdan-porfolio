@@ -280,7 +280,7 @@ const bigProjects = {
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://agrolinkgh.com"
+          url: "https://www.agrolinkgh.com/"
         }
       ]
     },
@@ -302,7 +302,7 @@ const bigProjects = {
       footerLink: [
         {
           name: "Visit Website",
-          url: "#"
+          url: "https://www.exsiedelivery.com/"
         }
       ]
     },
@@ -313,7 +313,7 @@ const bigProjects = {
       footerLink: [
         {
           name: "Visit Website",
-          url: "#"
+          url: "https://sani-sentinel.vercel.app/"
         }
       ]
     },
@@ -324,7 +324,7 @@ const bigProjects = {
       footerLink: [
         {
           name: "Visit Website",
-          url: "#"
+          url: "https://www.rubyfath.com/"
         }
       ]
     },
@@ -335,7 +335,7 @@ const bigProjects = {
       footerLink: [
         {
           name: "Visit Website",
-          url: "#"
+          url: "https://ecogrow4.vercel.app/"
         }
       ]
     },
@@ -346,7 +346,7 @@ const bigProjects = {
       footerLink: [
         {
           name: "Visit Website",
-          url: "#"
+          url: "https://fyps.vercel.app/"
         }
       ]
     }
