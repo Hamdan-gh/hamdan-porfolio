@@ -167,7 +167,7 @@ const workExperiences = {
     {
       role: "Founder & Lead Developer",
       company: "AgroLink",
-      companylogo: require("./assets/images/agrolink_logo.png"),
+      companylogo: require("./assets/images/agrolink.jpg"),
       date: "2024 - Present",
       desc: "Revolutionizing agricultural trade in Northern Ghana",
       descBullets: [
@@ -195,7 +195,7 @@ const workExperiences = {
     {
       role: "Internship - Customer Care & IT Support",
       company: "Stanbic Bank (via AgroLink Partnership)",
-      companylogo: require("./assets/images/agrolink_logo.png"),
+      companylogo: require("./assets/images/stanbic bank.jpg"),
       date: "2024",
       desc: "Banking Technology & Customer Service",
       descBullets: [
