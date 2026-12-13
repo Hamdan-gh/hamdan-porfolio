@@ -285,17 +285,6 @@ const bigProjects = {
       ]
     },
     {
-      image: require("./assets/images/higan_banner.png"),
-      projectName: "HIGAN TECHNOLOGIES",
-      projectDesc: "Technology company building innovative software solutions including payment systems, delivery platforms, and custom business applications for African markets.",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "#"
-        }
-      ]
-    },
-    {
       image: require("./assets/images/Exsie page.png"),
       projectName: "EXSIE Delivery",
       projectDesc: "On-demand delivery platform streamlining logistics and package delivery services with real-time tracking and efficient route optimization.",
