@@ -1,0 +1,239 @@
+// Global Color Palette and Theme Variables
+
+// Primary Brand Colors
+$primaryColor: #6c63ff;
+$primaryColorDark: #5a52d5;
+$primaryColorLight: #9b95ff;
+
+// Accent Colors
+$accentColor: #55198b;
+$accentColorLight: #7c3aad;
+$highlightColor: #ffc107;
+
+// Light Theme Colors
+$lightBackground1: #ffffff;
+$lightBackground2: #f8f9fa;
+$lightBackground3: #f1f3f5;
+$textColorLight: #2d3436;
+$textColorLightSecondary: #636e72;
+$subTitleLight: #868e96;
+$borderLight: #e9ecef;
+$cardShadowLight: 0 2px 10px rgba(0, 0, 0, 0.08);
+$cardHoverShadowLight: 0 8px 25px rgba(0, 0, 0, 0.12);
+
+// Dark Theme Colors
+$darkBackground: #171c28;
+$darkBackground2: #1e2535;
+$darkBackground3: #252d3f;
+$textColorDark: #ffffff;
+$textColorDarkSecondary: #b8bbc2;
+$subTitleDark: #868e96;
+$borderDark: #2d3748;
+$cardShadowDark: 0 2px 10px rgba(0, 0, 0, 0.3);
+$cardHoverShadowDark: 0 8px 25px rgba(0, 0, 0, 0.4);
+
+// Status Colors
+$successColor: #10b981;
+$warningColor: #f59e0b;
+$errorColor: #ef4444;
+$infoColor: #3b82f6;
+
+// Gradients
+$gradientPrimary: linear-gradient(135deg, $primaryColor 0%, $accentColor 100%);
+$gradientSuccess: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+$gradientWarning: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+$gradientPurple: linear-gradient(135deg, #8b5cf6 0%, #c084fc 100%);
+
+// Typography
+$fontFamily: "Montserrat", "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  "Roboto", "Helvetica Neue", Arial, sans-serif;
+$fontFamilyCode: "Consolas", "Monaco", "Courier New", monospace;
+
+// Font Sizes
+$fontSizeXL: 2.5rem; // 40px
+$fontSizeL: 2rem; // 32px
+$fontSizeM: 1.5rem; // 24px
+$fontSizeBase: 1rem; // 16px
+$fontSizeS: 0.875rem; // 14px
+$fontSizeXS: 0.75rem; // 12px
+
+// Font Weights
+$fontWeightLight: 400;
+$fontWeightNormal: 500;
+$fontWeightSemiBold: 600;
+$fontWeightBold: 700;
+
+// Spacing Scale
+$spacing1: 0.25rem; // 4px
+$spacing2: 0.5rem; // 8px
+$spacing3: 0.75rem; // 12px
+$spacing4: 1rem; // 16px
+$spacing5: 1.5rem; // 24px
+$spacing6: 2rem; // 32px
+$spacing7: 2.5rem; // 40px
+$spacing8: 3rem; // 48px
+$spacing10: 4rem; // 64px
+$spacing12: 6rem; // 96px
+
+// Border Radius
+$radiusSmall: 4px;
+$radiusMedium: 8px;
+$radiusLarge: 12px;
+$radiusXL: 16px;
+$radiusRound: 50%;
+
+// Transitions
+$transitionFast: 0.2s ease;
+$transitionBase: 0.3s ease;
+$transitionSlow: 0.5s ease;
+
+// Z-Index Layers
+$zIndexDropdown: 1000;
+$zIndexSticky: 1020;
+$zIndexFixed: 1030;
+$zIndexModal: 1040;
+$zIndexTooltip: 1050;
+
+// Responsive Breakpoints
+$breakpointXS: 480px;
+$breakpointSM: 768px;
+$breakpointMD: 1024px;
+$breakpointLG: 1280px;
+$breakpointXL: 1536px;
+
+// Container Max Widths
+$containerSM: 640px;
+$containerMD: 768px;
+$containerLG: 1024px;
+$containerXL: 1280px;
+
+// Header Height
+$headerHeight: 70px;
+$headerHeightMobile: 60px;
+
+// Animation Keyframes
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+// Utility Mixins
+@mixin flexCenter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flexBetween {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin flexColumn {
+  display: flex;
+  flex-direction: column;
+}
+
+@mixin card {
+  background: var(--cardBackground);
+  border-radius: $radiusLarge;
+  padding: $spacing6;
+  box-shadow: var(--cardShadow);
+  transition: transform $transitionBase, box-shadow $transitionBase;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--cardHoverShadow);
+  }
+}
+
+@mixin button {
+  padding: $spacing3 $spacing5;
+  border-radius: $radiusMedium;
+  font-weight: $fontWeightSemiBold;
+  font-size: $fontSizeBase;
+  cursor: pointer;
+  transition: all $transitionBase;
+  border: none;
+  outline: none;
+  
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+// Responsive Mixins
+@mixin mobile {
+  @media (max-width: #{$breakpointSM - 1px}) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media (min-width: $breakpointSM) and (max-width: #{$breakpointMD - 1px}) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: $breakpointMD) {
+    @content;
+  }
+}
+
+@mixin large {
+  @media (min-width: $breakpointLG) {
+    @content;
+  }
+}

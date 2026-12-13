@@ -1,0 +1,120 @@
+@import "../../_globalColor.scss";
+
+.achievement-main {
+  background: var(--backgroundColor2);
+
+  .achievement-header {
+    text-align: center;
+    margin-bottom: $spacing10;
+
+    @include mobile {
+      margin-bottom: $spacing6;
+    }
+  }
+
+  .section-title {
+    font-size: $fontSizeXL;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+
+    @include mobile {
+      font-size: $fontSizeL;
+    }
+  }
+
+  .section-subtitle {
+    font-size: $fontSizeBase;
+    color: var(--subTitle);
+    margin-top: $spacing3;
+  }
+
+  .achievement-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: $spacing6;
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      gap: $spacing4;
+    }
+  }
+
+  .achievement-card {
+    @include card;
+    @include flexColumn;
+    gap: 0;
+    overflow: hidden;
+    padding: 0;
+  }
+
+  .achievement-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background: var(--backgroundColor3);
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform $transitionSlow;
+    }
+  }
+
+  .achievement-card:hover .achievement-image img {
+    transform: scale(1.05);
+  }
+
+  .achievement-content {
+    padding: $spacing5;
+    @include flexColumn;
+    gap: $spacing3;
+    flex: 1;
+  }
+
+  .achievement-title {
+    font-size: $fontSizeBase;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+    margin: 0;
+    line-height: 1.4;
+  }
+
+  .achievement-subtitle {
+    font-size: $fontSizeS;
+    color: var(--textColorSecondary);
+    line-height: 1.6;
+    margin: 0;
+    flex: 1;
+  }
+
+  .achievement-footer {
+    display: flex;
+    gap: $spacing3;
+    flex-wrap: wrap;
+    margin-top: $spacing2;
+  }
+
+  .achievement-link {
+    @include flexCenter;
+    gap: $spacing2;
+    color: $primaryColor;
+    text-decoration: none;
+    font-size: $fontSizeS;
+    font-weight: $fontWeightSemiBold;
+    transition: all $transitionBase;
+
+    i {
+      font-size: 0.875rem;
+      transition: transform $transitionBase;
+    }
+
+    &:hover {
+      color: $primaryColorDark;
+      
+      i {
+        transform: translateX(3px);
+      }
+    }
+  }
+}

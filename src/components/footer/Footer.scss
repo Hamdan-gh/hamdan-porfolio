@@ -1,0 +1,134 @@
+@import "../../_globalColor.scss";
+
+.footer {
+  background: var(--backgroundColor2);
+  border-top: 1px solid var(--borderColor);
+  padding: $spacing10 0 $spacing5 0;
+
+  @include mobile {
+    padding: $spacing8 0 $spacing4 0;
+  }
+
+  .footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: $spacing8;
+    margin-bottom: $spacing8;
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      gap: $spacing6;
+      margin-bottom: $spacing6;
+    }
+  }
+
+  .footer-section {
+    @include flexColumn;
+    gap: $spacing3;
+  }
+
+  .footer-logo {
+    font-size: $fontSizeL;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+    margin: 0;
+
+    .footer-dot {
+      color: $primaryColor;
+    }
+  }
+
+  .footer-tagline {
+    font-size: $fontSizeS;
+    color: var(--subTitle);
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  .footer-title {
+    font-size: $fontSizeBase;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+    margin: 0 0 $spacing3 0;
+  }
+
+  .footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    @include flexColumn;
+    gap: $spacing2;
+
+    li {
+      a {
+        font-size: $fontSizeS;
+        color: var(--textColorSecondary);
+        text-decoration: none;
+        transition: color $transitionFast;
+        display: inline-block;
+
+        &:hover {
+          color: $primaryColor;
+          transform: translateX(3px);
+        }
+      }
+    }
+  }
+
+  .footer-text {
+    font-size: $fontSizeS;
+    color: var(--textColorSecondary);
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  .footer-btn {
+    align-self: flex-start;
+    margin-top: $spacing2;
+  }
+
+  .footer-bottom {
+    @include flexBetween;
+    padding-top: $spacing5;
+    border-top: 1px solid var(--borderColor);
+    gap: $spacing4;
+
+    @include mobile {
+      flex-direction: column;
+      text-align: center;
+      gap: $spacing2;
+    }
+  }
+
+  .footer-copyright,
+  .footer-made-with {
+    font-size: $fontSizeXS;
+    color: var(--subTitle);
+    margin: 0;
+  }
+
+  .footer-made-with {
+    @include flexCenter;
+    gap: $spacing1;
+
+    i {
+      color: $errorColor;
+      animation: heartbeat 1.5s ease-in-out infinite;
+    }
+  }
+}
+
+@keyframes heartbeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  10%,
+  30% {
+    transform: scale(1.1);
+  }
+  20%,
+  40% {
+    transform: scale(1.05);
+  }
+}

@@ -1,0 +1,164 @@
+@import "../../_globalColor.scss";
+
+.startup-projects-main {
+  background: var(--backgroundColor);
+
+  .projects-header {
+    text-align: center;
+    margin-bottom: $spacing8;
+
+    @include mobile {
+      margin-bottom: $spacing6;
+    }
+  }
+
+  .section-title {
+    font-size: $fontSizeXL;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+
+    @include mobile {
+      font-size: $fontSizeL;
+    }
+  }
+
+  .section-subtitle {
+    font-size: $fontSizeBase;
+    color: var(--subTitle);
+    margin-top: $spacing3;
+  }
+
+  .projects-filter {
+    @include flexCenter;
+    gap: $spacing3;
+    flex-wrap: wrap;
+    margin-bottom: $spacing8;
+
+    @include mobile {
+      gap: $spacing2;
+      margin-bottom: $spacing6;
+    }
+  }
+
+  .filter-btn {
+    padding: $spacing2 $spacing4;
+    border: 2px solid var(--borderColor);
+    background: transparent;
+    color: var(--textColor);
+    border-radius: $radiusMedium;
+    font-size: $fontSizeS;
+    font-weight: $fontWeightSemiBold;
+    cursor: pointer;
+    transition: all $transitionBase;
+
+    @include mobile {
+      padding: $spacing2 $spacing3;
+      font-size: $fontSizeXS;
+    }
+
+    &:hover {
+      border-color: $primaryColor;
+      color: $primaryColor;
+    }
+
+    &.active {
+      background: $gradientPrimary;
+      border-color: transparent;
+      color: white;
+    }
+  }
+
+  .projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: $spacing6;
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      gap: $spacing4;
+    }
+  }
+
+  .project-card {
+    @include card;
+    @include flexColumn;
+    gap: 0;
+    overflow: hidden;
+    padding: 0;
+  }
+
+  .project-image {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform $transitionSlow;
+    }
+  }
+
+  .project-card:hover .project-image img {
+    transform: scale(1.1);
+  }
+
+  .project-content {
+    padding: $spacing5;
+    @include flexColumn;
+    gap: $spacing3;
+    flex: 1;
+  }
+
+  .project-name {
+    font-size: $fontSizeM;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+    margin: 0;
+
+    @include mobile {
+      font-size: $fontSizeBase;
+    }
+  }
+
+  .project-desc {
+    font-size: $fontSizeS;
+    color: var(--textColorSecondary);
+    line-height: 1.6;
+    margin: 0;
+    flex: 1;
+  }
+
+  .project-footer {
+    display: flex;
+    gap: $spacing3;
+    flex-wrap: wrap;
+    margin-top: $spacing2;
+  }
+
+  .project-link {
+    @include flexCenter;
+    gap: $spacing2;
+    padding: $spacing2 $spacing4;
+    border-radius: $radiusMedium;
+    background: $gradientPrimary;
+    color: white;
+    text-decoration: none;
+    font-size: $fontSizeS;
+    font-weight: $fontWeightSemiBold;
+    transition: all $transitionBase;
+
+    i {
+      transition: transform $transitionBase;
+    }
+
+    &:hover {
+      box-shadow: 0 4px 15px rgba($primaryColor, 0.4);
+      
+      i {
+        transform: translateX(3px);
+      }
+    }
+  }
+}

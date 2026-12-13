@@ -1,0 +1,113 @@
+@import "../../_globalColor.scss";
+
+.blogs-main {
+  background: var(--backgroundColor);
+
+  .blogs-header {
+    text-align: center;
+    margin-bottom: $spacing10;
+
+    @include mobile {
+      margin-bottom: $spacing6;
+    }
+  }
+
+  .section-title {
+    font-size: $fontSizeXL;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+
+    @include mobile {
+      font-size: $fontSizeL;
+    }
+  }
+
+  .section-subtitle {
+    font-size: $fontSizeBase;
+    color: var(--subTitle);
+    margin-top: $spacing3;
+  }
+
+  .blogs-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: $spacing5;
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      gap: $spacing4;
+    }
+  }
+
+  .blog-card {
+    @include card;
+    display: flex;
+    gap: $spacing4;
+    text-decoration: none;
+    cursor: pointer;
+
+    @include mobile {
+      flex-direction: column;
+    }
+  }
+
+  .blog-icon {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    @include flexCenter;
+    border-radius: $radiusMedium;
+    background: $gradientPrimary;
+
+    i {
+      font-size: 1.5rem;
+      color: white;
+    }
+  }
+
+  .blog-content {
+    flex: 1;
+    @include flexColumn;
+    gap: $spacing2;
+  }
+
+  .blog-title {
+    font-size: $fontSizeBase;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+    margin: 0;
+    transition: color $transitionFast;
+  }
+
+  .blog-card:hover .blog-title {
+    color: $primaryColor;
+  }
+
+  .blog-description {
+    font-size: $fontSizeS;
+    color: var(--textColorSecondary);
+    line-height: 1.6;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .blog-read-more {
+    @include flexCenter;
+    gap: $spacing2;
+    color: $primaryColor;
+    font-size: $fontSizeS;
+    font-weight: $fontWeightSemiBold;
+    margin-top: $spacing1;
+
+    i {
+      transition: transform $transitionBase;
+    }
+  }
+
+  .blog-card:hover .blog-read-more i {
+    transform: translateX(3px);
+  }
+}

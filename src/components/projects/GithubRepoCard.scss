@@ -1,0 +1,105 @@
+@import "../../_globalColor.scss";
+
+.github-repo-card {
+  @include card;
+  @include flexColumn;
+  gap: $spacing4;
+  text-decoration: none;
+  cursor: pointer;
+  height: 100%;
+
+  .repo-header {
+    @include flexBetween;
+    align-items: flex-start;
+  }
+
+  .repo-icon {
+    width: 40px;
+    height: 40px;
+    @include flexCenter;
+    border-radius: $radiusMedium;
+    background: var(--backgroundColor3);
+
+    i {
+      font-size: 1.25rem;
+      color: $primaryColor;
+    }
+  }
+
+  .repo-links {
+    i {
+      font-size: 1rem;
+      color: var(--subTitle);
+      transition: color $transitionFast;
+    }
+  }
+
+  &:hover .repo-links i {
+    color: $primaryColor;
+  }
+
+  .repo-content {
+    flex: 1;
+    @include flexColumn;
+    gap: $spacing2;
+  }
+
+  .repo-name {
+    font-size: $fontSizeBase;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+    margin: 0;
+    transition: color $transitionFast;
+  }
+
+  &:hover .repo-name {
+    color: $primaryColor;
+  }
+
+  .repo-description {
+    font-size: $fontSizeS;
+    color: var(--textColorSecondary);
+    line-height: 1.6;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .repo-footer {
+    padding-top: $spacing3;
+    border-top: 1px solid var(--borderColor);
+  }
+
+  .repo-stats {
+    display: flex;
+    gap: $spacing4;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .repo-language {
+    @include flexCenter;
+    gap: $spacing1;
+    font-size: $fontSizeXS;
+    color: var(--textColorSecondary);
+
+    .language-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: $radiusRound;
+    }
+  }
+
+  .repo-stat {
+    @include flexCenter;
+    gap: $spacing1;
+    font-size: $fontSizeXS;
+    color: var(--textColorSecondary);
+
+    i {
+      font-size: 0.875rem;
+    }
+  }
+}

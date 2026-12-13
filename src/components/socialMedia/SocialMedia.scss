@@ -1,0 +1,96 @@
+@import "../../_globalColor.scss";
+
+.social-media-div {
+  display: flex;
+  gap: $spacing3;
+  margin: $spacing4 0;
+}
+
+.icon-button {
+  width: 45px;
+  height: 45px;
+  @include flexCenter;
+  border-radius: $radiusMedium;
+  position: relative;
+  overflow: hidden;
+  transition: all $transitionBase;
+  cursor: pointer;
+  
+  i {
+    font-size: 1.25rem;
+    color: var(--textColor);
+    z-index: 2;
+    transition: color $transitionBase;
+  }
+
+  span {
+    position: absolute;
+    width: 0;
+    height: 100%;
+    top: 0;
+    left: 0;
+    transition: width $transitionBase;
+    z-index: 1;
+  }
+
+  &:hover {
+    transform: translateY(-3px);
+
+    i {
+      color: white;
+    }
+
+    span {
+      width: 100%;
+    }
+  }
+
+  // Platform-specific colors
+  &.github {
+    background: var(--backgroundColor2);
+    
+    span {
+      background: linear-gradient(135deg, #333, #000);
+    }
+  }
+
+  &.linkedin {
+    background: var(--backgroundColor2);
+    
+    span {
+      background: linear-gradient(135deg, #0077b5, #005885);
+    }
+  }
+
+  &.google {
+    background: var(--backgroundColor2);
+    
+    span {
+      background: linear-gradient(135deg, #ea4335, #c5221f);
+    }
+  }
+
+  &.twitter {
+    background: var(--backgroundColor2);
+    
+    span {
+      background: linear-gradient(135deg, #1da1f2, #0c85d0);
+    }
+  }
+
+  &.facebook {
+    background: var(--backgroundColor2);
+    
+    span {
+      background: linear-gradient(135deg, #1877f2, #0c63d4);
+    }
+  }
+
+  &.instagram {
+    background: var(--backgroundColor2);
+    
+    span {
+      background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af);
+    }
+  }
+}

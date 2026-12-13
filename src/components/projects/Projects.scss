@@ -1,0 +1,68 @@
+@import "../../_globalColor.scss";
+
+.projects-main {
+  background: var(--backgroundColor2);
+
+  .projects-header {
+    text-align: center;
+    margin-bottom: $spacing10;
+
+    @include mobile {
+      margin-bottom: $spacing6;
+    }
+  }
+
+  .section-title {
+    font-size: $fontSizeXL;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+
+    @include mobile {
+      font-size: $fontSizeL;
+    }
+  }
+
+  .section-subtitle {
+    font-size: $fontSizeBase;
+    color: var(--subTitle);
+    margin-top: $spacing3;
+  }
+
+  .projects-loading {
+    @include flexCenter;
+    @include flexColumn;
+    gap: $spacing4;
+    padding: $spacing10 0;
+
+    .loader {
+      width: 50px;
+      height: 50px;
+      border: 4px solid var(--borderColor);
+      border-top-color: $primaryColor;
+      border-radius: $radiusRound;
+      animation: spin 1s linear infinite;
+    }
+
+    p {
+      font-size: $fontSizeBase;
+      color: var(--subTitle);
+    }
+  }
+
+  .repos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: $spacing5;
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      gap: $spacing4;
+    }
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

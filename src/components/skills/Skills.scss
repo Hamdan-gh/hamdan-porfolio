@@ -1,0 +1,68 @@
+@import "../../_globalColor.scss";
+
+.skills-main {
+  background: var(--backgroundColor);
+
+  .skills-header {
+    text-align: center;
+    margin-bottom: $spacing10;
+
+    @include mobile {
+      margin-bottom: $spacing6;
+    }
+  }
+
+  .section-title {
+    font-size: $fontSizeXL;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+
+    @include mobile {
+      font-size: $fontSizeL;
+    }
+  }
+
+  .section-subtitle {
+    font-size: $fontSizeBase;
+    color: var(--subTitle);
+    max-width: 700px;
+    margin: $spacing4 auto 0;
+  }
+
+  .skills-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $spacing8;
+    align-items: center;
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      gap: $spacing6;
+    }
+  }
+
+  .skills-content {
+    @include flexColumn;
+    gap: $spacing3;
+  }
+
+  .skill-item {
+    display: flex;
+    align-items: flex-start;
+
+    p {
+      font-size: $fontSizeBase;
+      color: var(--textColorSecondary);
+      line-height: 1.8;
+      margin: 0;
+    }
+  }
+
+  .skills-image-div {
+    @include flexCenter;
+
+    @include mobile {
+      order: -1;
+    }
+  }
+}

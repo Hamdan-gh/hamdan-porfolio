@@ -1,0 +1,229 @@
+@import "./_globalColor.scss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  font-family: $fontFamily;
+  font-size: $fontSizeBase;
+  line-height: 1.6;
+  color: var(--textColor);
+  background-color: var(--backgroundColor);
+  transition: background-color $transitionBase, color $transitionBase;
+  overflow-x: hidden;
+}
+
+code {
+  font-family: $fontFamilyCode;
+}
+
+// CSS Variables for Theme Switching
+[data-theme="light"] {
+  --backgroundColor: #{$lightBackground1};
+  --backgroundColor2: #{$lightBackground2};
+  --backgroundColor3: #{$lightBackground3};
+  --textColor: #{$textColorLight};
+  --textColorSecondary: #{$textColorLightSecondary};
+  --subTitle: #{$subTitleLight};
+  --borderColor: #{$borderLight};
+  --cardBackground: #{$lightBackground1};
+  --cardShadow: #{$cardShadowLight};
+  --cardHoverShadow: #{$cardHoverShadowLight};
+  --headerBackground: rgba(255, 255, 255, 0.95);
+  --headerShadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] {
+  --backgroundColor: #{$darkBackground};
+  --backgroundColor2: #{$darkBackground2};
+  --backgroundColor3: #{$darkBackground3};
+  --textColor: #{$textColorDark};
+  --textColorSecondary: #{$textColorDarkSecondary};
+  --subTitle: #{$subTitleDark};
+  --borderColor: #{$borderDark};
+  --cardBackground: #{$darkBackground2};
+  --cardShadow: #{$cardShadowDark};
+  --cardHoverShadow: #{$cardHoverShadowDark};
+  --headerBackground: rgba(23, 28, 40, 0.95);
+  --headerShadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+// Scrollbar Styling
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--backgroundColor2);
+}
+
+::-webkit-scrollbar-thumb {
+  background: $primaryColor;
+  border-radius: $radiusMedium;
+
+  &:hover {
+    background: $primaryColorDark;
+  }
+}
+
+// Selection
+::selection {
+  background: $primaryColor;
+  color: white;
+}
+
+::-moz-selection {
+  background: $primaryColor;
+  color: white;
+}
+
+// Container
+.container {
+  width: 100%;
+  max-width: $containerXL;
+  margin: 0 auto;
+  padding: 0 $spacing6;
+
+  @include mobile {
+    padding: 0 $spacing4;
+  }
+}
+
+// Section
+.section {
+  padding: $spacing12 0;
+
+  @include mobile {
+    padding: $spacing8 0;
+  }
+}
+
+// Buttons
+.btn {
+  @include button;
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing2;
+  text-decoration: none;
+  
+  &-primary {
+    background: $gradientPrimary;
+    color: white;
+    
+    &:hover {
+      box-shadow: 0 4px 15px rgba($primaryColor, 0.4);
+    }
+  }
+  
+  &-secondary {
+    background: transparent;
+    color: $primaryColor;
+    border: 2px solid $primaryColor;
+    
+    &:hover {
+      background: $primaryColor;
+      color: white;
+    }
+  }
+
+  &-outline {
+    background: transparent;
+    color: var(--textColor);
+    border: 2px solid var(--borderColor);
+    
+    &:hover {
+      border-color: $primaryColor;
+      color: $primaryColor;
+    }
+  }
+}
+
+// Headings
+h1, h2, h3, h4, h5, h6 {
+  font-weight: $fontWeightBold;
+  line-height: 1.2;
+  margin-bottom: $spacing4;
+}
+
+h1 {
+  font-size: $fontSizeXL;
+  
+  @include mobile {
+    font-size: $fontSizeL;
+  }
+}
+
+h2 {
+  font-size: $fontSizeL;
+  
+  @include mobile {
+    font-size: $fontSizeM;
+  }
+}
+
+h3 {
+  font-size: $fontSizeM;
+}
+
+// Links
+a {
+  color: $primaryColor;
+  text-decoration: none;
+  transition: color $transitionFast;
+  
+  &:hover {
+    color: $primaryColorDark;
+  }
+}
+
+// Images
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+// Utility Classes
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.mt-1 { margin-top: $spacing2; }
+.mt-2 { margin-top: $spacing4; }
+.mt-3 { margin-top: $spacing6; }
+.mt-4 { margin-top: $spacing8; }
+
+.mb-1 { margin-bottom: $spacing2; }
+.mb-2 { margin-bottom: $spacing4; }
+.mb-3 { margin-bottom: $spacing6; }
+.mb-4 { margin-bottom: $spacing8; }
+
+.fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.slide-in-left {
+  animation: slideInLeft 0.6s ease-out;
+}
+
+.slide-in-right {
+  animation: slideInRight 0.6s ease-out;
+}

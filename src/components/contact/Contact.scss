@@ -1,0 +1,174 @@
+@import "../../_globalColor.scss";
+
+.contact-main {
+  background: var(--backgroundColor);
+
+  .contact-header {
+    text-align: center;
+    margin-bottom: $spacing10;
+
+    @include mobile {
+      margin-bottom: $spacing6;
+    }
+  }
+
+  .section-title {
+    font-size: $fontSizeXL;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+
+    @include mobile {
+      font-size: $fontSizeL;
+    }
+  }
+
+  .section-subtitle {
+    font-size: $fontSizeBase;
+    color: var(--subTitle);
+    margin-top: $spacing3;
+  }
+
+  .contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: $spacing8;
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      gap: $spacing6;
+    }
+  }
+
+  .contact-info {
+    @include flexColumn;
+    gap: $spacing5;
+  }
+
+  .contact-info-card {
+    @include card;
+    @include flexColumn;
+    align-items: center;
+    text-align: center;
+    gap: $spacing3;
+    padding: $spacing5;
+
+    .contact-icon {
+      width: 60px;
+      height: 60px;
+      @include flexCenter;
+      border-radius: $radiusMedium;
+      background: $gradientPrimary;
+
+      i {
+        font-size: 1.5rem;
+        color: white;
+      }
+    }
+
+    h3 {
+      font-size: $fontSizeBase;
+      font-weight: $fontWeightBold;
+      color: var(--textColor);
+      margin: 0;
+    }
+
+    p {
+      font-size: $fontSizeS;
+      color: var(--textColorSecondary);
+      margin: 0;
+      word-break: break-word;
+    }
+
+    .copy-btn {
+      @include button;
+      background: transparent;
+      color: $primaryColor;
+      border: 2px solid $primaryColor;
+      padding: $spacing2 $spacing4;
+      font-size: $fontSizeS;
+
+      &:hover {
+        background: $primaryColor;
+        color: white;
+      }
+    }
+  }
+
+  .contact-form-container {
+    @include card;
+  }
+
+  .contact-form {
+    @include flexColumn;
+    gap: $spacing4;
+  }
+
+  .form-group {
+    @include flexColumn;
+    gap: $spacing2;
+
+    label {
+      font-size: $fontSizeS;
+      font-weight: $fontWeightSemiBold;
+      color: var(--textColor);
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: $spacing3;
+      border: 2px solid var(--borderColor);
+      border-radius: $radiusMedium;
+      background: var(--backgroundColor2);
+      color: var(--textColor);
+      font-size: $fontSizeBase;
+      font-family: $fontFamily;
+      transition: all $transitionBase;
+
+      &:focus {
+        outline: none;
+        border-color: $primaryColor;
+        box-shadow: 0 0 0 3px rgba($primaryColor, 0.1);
+      }
+
+      &::placeholder {
+        color: var(--subTitle);
+      }
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+  }
+
+  .submit-btn {
+    width: 100%;
+    margin-top: $spacing2;
+  }
+
+  .form-message {
+    @include flexCenter;
+    gap: $spacing2;
+    padding: $spacing3;
+    border-radius: $radiusMedium;
+    font-size: $fontSizeS;
+    font-weight: $fontWeightSemiBold;
+
+    &.success {
+      background: rgba($successColor, 0.1);
+      color: $successColor;
+      border: 1px solid rgba($successColor, 0.3);
+    }
+
+    &.error {
+      background: rgba($errorColor, 0.1);
+      color: $errorColor;
+      border: 1px solid rgba($errorColor, 0.3);
+    }
+
+    i {
+      font-size: 1rem;
+    }
+  }
+}

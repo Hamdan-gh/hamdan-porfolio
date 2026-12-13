@@ -1,0 +1,41 @@
+@import "../../_globalColor.scss";
+
+.education-main {
+  background: var(--backgroundColor2);
+
+  .education-header {
+    text-align: center;
+    margin-bottom: $spacing10;
+
+    @include mobile {
+      margin-bottom: $spacing6;
+    }
+  }
+
+  .section-title {
+    font-size: $fontSizeXL;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+
+    @include mobile {
+      font-size: $fontSizeL;
+    }
+  }
+
+  .section-subtitle {
+    font-size: $fontSizeBase;
+    color: var(--subTitle);
+    margin-top: $spacing3;
+  }
+
+  .education-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+    gap: $spacing6;
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      gap: $spacing4;
+    }
+  }
+}

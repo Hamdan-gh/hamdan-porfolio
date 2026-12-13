@@ -1,0 +1,115 @@
+@import "../../_globalColor.scss";
+
+.talks-main {
+  background: var(--backgroundColor2);
+
+  .talks-header {
+    text-align: center;
+    margin-bottom: $spacing10;
+
+    @include mobile {
+      margin-bottom: $spacing6;
+    }
+  }
+
+  .section-title {
+    font-size: $fontSizeXL;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+
+    @include mobile {
+      font-size: $fontSizeL;
+    }
+  }
+
+  .section-subtitle {
+    font-size: $fontSizeBase;
+    color: var(--subTitle);
+    margin-top: $spacing3;
+  }
+
+  .talks-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: $spacing5;
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      gap: $spacing4;
+    }
+  }
+
+  .talk-card {
+    @include card;
+    display: flex;
+    gap: $spacing4;
+
+    @include mobile {
+      flex-direction: column;
+    }
+  }
+
+  .talk-icon {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    @include flexCenter;
+    border-radius: $radiusMedium;
+    background: $gradientSuccess;
+
+    i {
+      font-size: 1.5rem;
+      color: white;
+    }
+  }
+
+  .talk-content {
+    flex: 1;
+    @include flexColumn;
+    gap: $spacing2;
+  }
+
+  .talk-title {
+    font-size: $fontSizeBase;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+    margin: 0;
+  }
+
+  .talk-subtitle {
+    font-size: $fontSizeS;
+    color: var(--textColorSecondary);
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  .talk-links {
+    display: flex;
+    gap: $spacing3;
+    flex-wrap: wrap;
+    margin-top: $spacing2;
+  }
+
+  .talk-link {
+    @include flexCenter;
+    gap: $spacing2;
+    padding: $spacing2 $spacing3;
+    border-radius: $radiusMedium;
+    background: var(--backgroundColor3);
+    color: $primaryColor;
+    text-decoration: none;
+    font-size: $fontSizeXS;
+    font-weight: $fontWeightSemiBold;
+    transition: all $transitionBase;
+
+    i {
+      font-size: 0.875rem;
+    }
+
+    &:hover {
+      background: $primaryColor;
+      color: white;
+      transform: translateY(-2px);
+    }
+  }
+}

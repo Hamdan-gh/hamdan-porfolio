@@ -1,0 +1,61 @@
+@import "../../_globalColor.scss";
+
+.scroll-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: $zIndexFixed;
+  opacity: 0;
+  visibility: hidden;
+  transition: all $transitionBase;
+
+  @include mobile {
+    bottom: 20px;
+    right: 20px;
+  }
+
+  &.visible {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .top-button {
+    width: 50px;
+    height: 50px;
+    border-radius: $radiusRound;
+    background: $gradientPrimary;
+    border: none;
+    @include flexCenter;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba($primaryColor, 0.4);
+    transition: all $transitionBase;
+
+    @include mobile {
+      width: 45px;
+      height: 45px;
+    }
+
+    i {
+      font-size: 1.25rem;
+      color: white;
+      transition: transform $transitionBase;
+
+      @include mobile {
+        font-size: 1.1rem;
+      }
+    }
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba($primaryColor, 0.5);
+
+      i {
+        transform: translateY(-3px);
+      }
+    }
+
+    &:active {
+      transform: translateY(-2px);
+    }
+  }
+}

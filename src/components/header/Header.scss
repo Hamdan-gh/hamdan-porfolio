@@ -1,0 +1,222 @@
+@import "../../_globalColor.scss";
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: $headerHeight;
+  background: var(--headerBackground);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  z-index: $zIndexSticky;
+  transition: all $transitionBase;
+
+  @include mobile {
+    height: $headerHeightMobile;
+  }
+
+  &.scrolled {
+    box-shadow: var(--headerShadow);
+  }
+
+  .header-content {
+    @include flexBetween;
+    height: 100%;
+  }
+
+  .logo {
+    font-size: 1.75rem;
+    font-weight: $fontWeightBold;
+    color: var(--textColor);
+    text-decoration: none;
+    transition: color $transitionFast;
+
+    @include mobile {
+      font-size: 1.5rem;
+    }
+
+    &:hover {
+      color: $primaryColor;
+    }
+
+    .logo-dot {
+      color: $primaryColor;
+    }
+  }
+
+  .nav-menu {
+    @include flexBetween;
+    gap: $spacing4;
+
+    @include mobile {
+      position: fixed;
+      top: $headerHeightMobile;
+      right: -100%;
+      width: 100%;
+      height: calc(100vh - #{$headerHeightMobile});
+      background: var(--backgroundColor);
+      flex-direction: column;
+      justify-content: flex-start;
+      padding: $spacing6 $spacing4;
+      transition: right $transitionBase;
+      box-shadow: -5px 0 20px rgba(0, 0, 0, 0.1);
+
+      &.active {
+        right: 0;
+      }
+    }
+  }
+
+  .nav-list {
+    display: flex;
+    list-style: none;
+    gap: $spacing5;
+    align-items: center;
+
+    @include mobile {
+      flex-direction: column;
+      width: 100%;
+      gap: 0;
+    }
+
+    li {
+      position: relative;
+
+      @include mobile {
+        width: 100%;
+        border-bottom: 1px solid var(--borderColor);
+      }
+
+      a {
+        color: var(--textColor);
+        font-size: $fontSizeBase;
+        font-weight: $fontWeightSemiBold;
+        text-decoration: none;
+        padding: $spacing2 0;
+        position: relative;
+        transition: color $transitionFast;
+
+        @include mobile {
+          display: block;
+          padding: $spacing4;
+          width: 100%;
+        }
+
+        &::after {
+          content: "";
+          position: absolute;
+          bottom: -2px;
+          left: 0;
+          width: 0;
+          height: 2px;
+          background: $gradientPrimary;
+          transition: width $transitionBase;
+
+          @include mobile {
+            display: none;
+          }
+        }
+
+        &:hover {
+          color: $primaryColor;
+
+          &::after {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+
+  .theme-toggle {
+    width: 40px;
+    height: 40px;
+    @include flexCenter;
+    border-radius: $radiusMedium;
+    background: var(--backgroundColor2);
+    cursor: pointer;
+    transition: all $transitionBase;
+
+    @include mobile {
+      margin-top: $spacing4;
+    }
+
+    i {
+      font-size: 1.25rem;
+      color: var(--textColor);
+      transition: transform $transitionBase;
+    }
+
+    &:hover {
+      background: $primaryColor;
+      transform: scale(1.05);
+
+      i {
+        color: white;
+        transform: rotate(20deg);
+      }
+    }
+  }
+
+  .mobile-menu-toggle {
+    display: none;
+    cursor: pointer;
+    z-index: $zIndexSticky + 1;
+
+    @include mobile {
+      display: block;
+    }
+
+    .hamburger {
+      width: 25px;
+      height: 20px;
+      position: relative;
+      cursor: pointer;
+
+      span {
+        display: block;
+        position: absolute;
+        height: 3px;
+        width: 100%;
+        background: var(--textColor);
+        border-radius: $radiusSmall;
+        opacity: 1;
+        left: 0;
+        transform: rotate(0deg);
+        transition: all $transitionBase;
+
+        &:nth-child(1) {
+          top: 0;
+        }
+
+        &:nth-child(2) {
+          top: 8px;
+        }
+
+        &:nth-child(3) {
+          top: 16px;
+        }
+      }
+
+      &.active {
+        span {
+          &:nth-child(1) {
+            top: 8px;
+            transform: rotate(135deg);
+          }
+
+          &:nth-child(2) {
+            opacity: 0;
+            left: -60px;
+          }
+
+          &:nth-child(3) {
+            top: 8px;
+            transform: rotate(-135deg);
+          }
+        }
+      }
+    }
+  }
+}

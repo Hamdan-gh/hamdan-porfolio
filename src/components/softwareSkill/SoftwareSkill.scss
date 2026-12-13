@@ -1,0 +1,65 @@
+@import "../../_globalColor.scss";
+
+.software-skills-main-div {
+  width: 100%;
+}
+
+.dev-icons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: $spacing4;
+  list-style: none;
+  padding: 0;
+
+  @include mobile {
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    gap: $spacing3;
+  }
+}
+
+.software-skill-inline {
+  @include flexColumn;
+  align-items: center;
+  gap: $spacing2;
+  padding: $spacing4;
+  background: var(--cardBackground);
+  border-radius: $radiusLarge;
+  box-shadow: var(--cardShadow);
+  transition: all $transitionBase;
+  cursor: pointer;
+
+  @include mobile {
+    padding: $spacing3;
+  }
+
+  i {
+    font-size: 3rem;
+    color: $primaryColor;
+    transition: transform $transitionBase;
+
+    @include mobile {
+      font-size: 2.5rem;
+    }
+  }
+
+  p {
+    font-size: $fontSizeS;
+    color: var(--textColorSecondary);
+    margin: 0;
+    text-align: center;
+    font-weight: $fontWeightSemiBold;
+
+    @include mobile {
+      font-size: $fontSizeXS;
+    }
+  }
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--cardHoverShadow);
+
+    i {
+      transform: scale(1.1);
+    }
+  }
+}
