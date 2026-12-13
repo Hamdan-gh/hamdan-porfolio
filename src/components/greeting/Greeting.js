@@ -1,12 +1,10 @@
-import React, { useContext } from "react";
+import React from "react";
 import Fade from "../animations/Fade";
-import { StyleContext } from "../../contexts/StyleContext";
 import "./Greeting.scss";
 import SocialMedia from "../socialMedia/SocialMedia";
-import { greeting, illustration } from "../../portfolio";
+import { greeting } from "../../portfolio";
 
 const Greeting = () => {
-  const { isDark } = useContext(StyleContext);
 
   return (
     <div className="greet-main" id="greeting">

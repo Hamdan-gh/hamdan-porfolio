@@ -1,7 +1,7 @@
 import React, { useState, useContext, useEffect } from "react";
 import { StyleContext } from "../../contexts/StyleContext";
 import "./Header.scss";
-import { greeting, workExperiences, skillsSection, openSource, bigProjects, achievementSection, blogSection, contactInfo } from "../../portfolio";
+import { greeting, workExperiences, skillsSection, openSource, bigProjects, achievementSection, blogSection } from "../../portfolio";
 
 const Header = () => {
   const { isDark, changeTheme } = useContext(StyleContext);

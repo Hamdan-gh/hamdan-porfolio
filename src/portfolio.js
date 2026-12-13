@@ -485,6 +485,14 @@ const twitterDetails = {
 
 const isHireable = true; // Set false if you are not looking for opportunities
 
+// Splash Screen
+
+const splashScreen = {
+  enabled: true, // set false to disable splash screen
+  animation: require("./assets/lottie/developer.json"),
+  duration: 2000 // Set animation duration in milliseconds
+};
+
 export {
   illustration,
   greeting,
@@ -503,12 +511,4 @@ export {
   contactInfo,
   twitterDetails,
   isHireable
-};
-
-// Splash Screen
-
-const splashScreen = {
-  enabled: true, // set false to disable splash screen
-  animation: require("./assets/lottie/developer.json"),
-  duration: 2000 // Set animation duration in milliseconds
 };

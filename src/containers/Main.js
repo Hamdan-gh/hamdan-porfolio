@@ -24,8 +24,7 @@ import {
   openSource,
   achievementSection,
   blogSection,
-  talkSection,
-  contactInfo
+  talkSection
 } from "../portfolio";
 import "./Main.scss";
 
