@@ -318,6 +318,17 @@ const bigProjects = {
       ]
     },
     {
+      image: require("./assets/images/stegagen page.png"),
+      projectName: "StegaGen - Secure Steganography",
+      projectDesc: "Advanced audio steganography system powered by genetic algorithms and AES-256 encryption. Hide audio files inside images with military-grade security and perfect imperceptibility.",
+      footerLink: [
+        {
+          name: "Visit Website",
+          url: "https://steagnography-system.vercel.app/"
+        }
+      ]
+    },
+    {
       image: require("./assets/images/ecogrow page.png"),
       projectName: "EcoGrow",
       projectDesc: "Blockchain-powered tree planting platform with QR code verification, smart contracts for carbon credits, and transparent environmental impact tracking.",
