@@ -37,7 +37,8 @@ function SplashScreen() {
     <div className="splash-screen">
       <div className="splash-content">
         <div className="splash-logo">
-          <h1>P-DEV</h1>
+          <h1>Dr. HIGAN</h1>
+          <p className="splash-tagline">Loading Portfolio...</p>
           <div className="splash-loader"></div>
         </div>
       </div>
