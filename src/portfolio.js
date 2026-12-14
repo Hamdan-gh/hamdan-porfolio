@@ -8,9 +8,9 @@ const illustration = {
 
 const greeting = {
   username: "Hamdan Sibdoo Zakaria Hamidu",
-  title: "Hi, I'm Hamdan (P-DEV)",
+  title: "Hi, I'm Hamdan (Dr. HIGAN)",
   subTitle: "Computer Science Graduate | Full-Stack & Software Developer | Founder of AgroLink & HIGAN TECHNOLOGIES",
-  resumeLink: "/resume.pdf", // Set to empty to hide the button
+  resumeLink: require("./assets/updated Hamdan Cv (1).pdf"), // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
